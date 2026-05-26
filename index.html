@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>خروف العيد بيكلمك!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-sheep" style="top: 10%; left: 10%;">🐑</div>
+    <div class="bg-sheep" style="top: 20%; right: 15%; font-size: 3rem; animation-delay: 0.5s;">🐑</div>
+    <div class="bg-sheep" style="top: 70%; left: 20%; font-size: 2.5rem; transform: scaleX(-1); animation-delay: 1s;">🐑</div>
+    <div class="bg-sheep" style="top: 80%; right: 10%; font-size: 4rem; animation-delay: 0.2s;">🐑</div>
+
+    <div class="container">
+        <div id="speech-bubble" class="hidden">
+            <p id="message-text"></p>
+        </div>
+
+        <svg id="main-sheep" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 50 150 Q 30 150 30 120 Q 30 90 60 90 Q 70 50 110 60 Q 140 40 160 70 Q 180 80 170 110 Q 190 140 160 150 Z" fill="#fff" />
+            
+            <rect x="70" y="140" width="12" height="40" fill="#222" rx="5"/>
+            <rect x="120" y="140" width="12" height="40" fill="#222" rx="5"/>
+
+            <ellipse cx="100" cy="100" rx="35" ry="45" fill="#333" />
+            
+            <circle cx="85" cy="90" r="12" fill="#fff" />
+            <circle cx="118" cy="85" r="16" fill="#fff" /> <circle cx="85" cy="90" r="4" fill="#000" />
+            <circle cx="116" cy="88" r="5" fill="#000" /> <path d="M 65 95 Q 40 90 50 110 Z" fill="#333" />
+            <path d="M 135 90 Q 160 80 150 100 Z" fill="#333" />
+
+            <g id="jaw">
+                <path d="M 85 115 Q 100 145 115 115" stroke="#333" stroke-width="4" fill="#600" />
+                <path d="M 90 115 Q 100 135 110 115" fill="#ff4d4d" /> 
+            </g>
+            
+            <circle cx="100" cy="55" r="15" fill="#fff"/>
+            <circle cx="85" cy="65" r="12" fill="#fff"/>
+            <circle cx="115" cy="65" r="12" fill="#fff"/>
+        </svg>
+
+        <button id="startBtn">مااااااع (يعني اضغط الزر) 🐑</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
